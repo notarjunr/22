@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Roast Kitchen | Artisan Indian Cafe</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="brand">THE ROAST <span>KITCHEN</span></div>
+        <div class="nav-icons">
+            <div class="cart-trigger" onclick="toggleCart()">
+                <span id="count">0</span>
+                <i class="fa-light fa-bag-shopping"></i> BAG
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-text">
+            <h1>Standard Coffee.<br>Indian Soul.</h1>
+            <p>A curated menu of small-batch roasts and artisanal plates.</p>
+        </div>
+    </header>
+
+    <section class="menu-section">
+        <div class="menu-tabs">
+            <button class="t-btn active" onclick="renderMenu('all', this)">All Day</button>
+            <button class="t-btn" onclick="renderMenu('coffee', this)">Coffee</button>
+            <button class="t-btn" onclick="renderMenu('plates', this)">Small Plates</button>
+        </div>
+
+        <div id="menu-container" class="standard-grid"></div>
+    </section>
+
+    <div id="cart-panel">
+        <div class="cart-inner">
+            <div class="cart-head">
+                <h3>Your Selection</h3>
+                <i class="fas fa-times" onclick="toggleCart()"></i>
+            </div>
+            <div id="cart-items"></div>
+            <div class="cart-checkout">
+                <div class="total-box">
+                    <span>Subtotal</span>
+                    <span id="total-price">₹0</span>
+                </div>
+                <button class="btn-main" onclick="checkout()">ORDER VIA WHATSAPP</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
